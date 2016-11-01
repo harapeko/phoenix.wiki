@@ -17,6 +17,18 @@ $ mix phoenix.server
 [Elixir](http://elixir-lang.org/)
 [Elixir shool](https://elixirschool.com/jp/lessons/basics/basics/)
 
+##psql
+[PostgreSQLの基本的なコマンド](http://qiita.com/H-A-L/items/fe8cb0e0ee0041ff3ceb)
+tableの中身どうやってみるんだっけーってなったのでメモ
+
+```
+$ psql
+\l #データベース一覧の表示
+\c データベース名 #データベースの選択
+\dt #テーブル一覧の表示
+\d テーブル名 #テーブル構造の表示
+```
+
 ##コマンド確認
 `$ mix -h`
 
