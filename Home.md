@@ -9,15 +9,5 @@ $ sudo service postgresql start
 $ mix phoenix.server
 ```
 
-#パッケージはここ
-https://hex.pm/
-
-```console:rails
-$ vim Gemfile
-$ bundle install --path vendor/bundle
-```
-
-```console:phoenix
-$ vim mix.exs
-$ mix deps.get
-```
+#参考URL
+[Rails(Ruby)と比べて理解するPhoenix(Elixir)〜コマンド編〜](http://qiita.com/konumashuri/items/923a45bec80b771d9372)
