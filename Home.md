@@ -10,4 +10,13 @@ $ mix phoenix.server
 ```
 
 #参考URL
+##Erlang
+[Erlang](http://www.erlang.org/)
+
+##Elixir
+[Elixir](http://elixir-lang.org/)
+[Elixir shool](https://elixirschool.com/jp/lessons/basics/basics/)
+
+##コマンド確認
+`$ mix -h`
 [Rails(Ruby)と比べて理解するPhoenix(Elixir)〜コマンド編〜](http://qiita.com/konumashuri/items/923a45bec80b771d9372)
