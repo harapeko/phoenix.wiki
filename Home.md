@@ -21,3 +21,5 @@ $ mix phoenix.server
 `$ mix -h`
 
 [Rails(Ruby)と比べて理解するPhoenix(Elixir)〜コマンド編〜](http://qiita.com/konumashuri/items/923a45bec80b771d9372)
+
+>mixはrailsで言うrakeとrails gなどの両方の役割を持っています。
