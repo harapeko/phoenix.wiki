@@ -23,3 +23,6 @@ $ mix phoenix.server
 [Rails(Ruby)と比べて理解するPhoenix(Elixir)〜コマンド編〜](http://qiita.com/konumashuri/items/923a45bec80b771d9372)
 
 >mixはrailsで言うrakeとrails gなどの両方の役割を持っています。
+
+##ルーティング追加
+[elixir on phoenix ルーティングの書き方についてまとめてみた](http://qiita.com/su_mi/items/1ec1df829a2325ff71bc)
