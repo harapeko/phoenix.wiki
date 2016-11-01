@@ -26,3 +26,5 @@ $ mix phoenix.server
 
 ##ルーティング追加
 [elixir on phoenix ルーティングの書き方についてまとめてみた](http://qiita.com/su_mi/items/1ec1df829a2325ff71bc)
+scope "/"のほうがウェブ
+scope "/api"のほうがAPI
